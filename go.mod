@@ -10,7 +10,7 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/gorilla/mux v1.8.1
-	github.com/grafana/tempo v1.5.1-0.20260814083532-9aaa676a7c84
+	github.com/grafana/tempo 50f02aa9de13
 	github.com/observatorium/api v0.1.3-0.20240311102334-63c873db5762
 	github.com/prometheus/client_golang v1.24.1
 	github.com/prometheus/client_model v0.6.2
